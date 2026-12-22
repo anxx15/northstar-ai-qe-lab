@@ -1,0 +1,25 @@
+{
+  "name": "northstar-ai-qe-lab",
+  "version": "1.0.0",
+  "description": "An advanced portfolio project demonstrating how Agentic AI, multi-agent orchestration, MCP, RAG and intelligent test automation can transform Quality Engineering in a financial institution.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anxx15/northstar-ai-qe-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anxx15/northstar-ai-qe-lab/issues"
+  },
+  "homepage": "https://github.com/anxx15/northstar-ai-qe-lab#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
